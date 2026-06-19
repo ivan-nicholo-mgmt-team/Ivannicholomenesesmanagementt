@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ivan Nicholo Private Security ID</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: white;
+}
+
+header {
+    background: #111a2e;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid gold;
+}
+
+header h1 {
+    margin: 0;
+    color: gold;
+    font-size: 26px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #ccc;
+}
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #141c33;
+    margin: 15px 0;
+    padding: 20px;
+    border-left: 5px solid gold;
+    border-radius: 10px;
+}
+
+.card h2 {
+    margin: 0;
+    color: gold;
+}
+
+.price {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #00ffcc;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    margin-top: 30px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>IVAN NICHOLo PRIVATE SECURITY ID</h1>
+    <p>Official Membership Cards & Security Identification Plans</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Bronze Security ID / Membership Card</h2>
+        <div class="price">$10</div>
+        <p>Basic verification access + digital membership card</p>
+        <a class="button" href="#">Get Membership</a>
+    </div>
+
+    <div class="card">
+        <h2>Silver Security ID / Membership Card</h2>
+        <div class="price">$25</div>
+        <p>Verified member status + priority support + digital ID</p>
+        <a class="button" href="#">Get Membership</a>
+    </div>
+
+    <div class="card">
+        <h2>Gold Security ID / Membership Card</h2>
+        <div class="price">$50</div>
+        <p>VIP security clearance + exclusive access + premium ID card</p>
+        <a class="button" href="#">Get Membership</a>
+    </div>
+
+    <div class="card">
+        <h2>Diamond Security ID / Membership Card</h2>
+        <div class="price">$100</div>
+        <p>Top-tier VIP access + full verification + elite membership status</p>
+        <a class="button" href="#">Get Membership</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Ivan Nicholo Private Security. All rights reserved.
+</footer>
+
+</body>
+</html>
